@@ -71,3 +71,41 @@ public:
     }
 }; 
 
+
+
+
+
+
+
+class Solution {
+public:
+    // Space Optimized Tabulation - We only need to store the down row & current row (O(2N)) No need to store whole dp table M*N 
+    // dp[i][j] = no. of paths from (i,j) to (m-1,n-1)
+    // TC = O(M*N)
+    // SC = O(N) 
+
+    int uniquePaths(int m, int n) {
+
+        vector<int> downrow(n,0); // 0 se bhrdo initially 
+
+        for(int i=m-1;i>=0;i--){
+
+            vector<int> currentrow(n,0);
+
+            for(int j=n-1;j>=0;j--){
+                
+                if(i==m-1 && j==n-1) currentrow[j]=1;
+        
+                else{
+                    currentrow[j] += downrow[j];
+                    if(j+1<n) currentrow[j] += currentrow[j+1];
+                }  
+            }
+
+            downrow = currentrow;
+        }
+
+        return downrow[0];
+    }
+};
+
