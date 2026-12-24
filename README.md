@@ -1,2 +1,6 @@
-# Dynamic_Programmming
-A structured journey to mastering Dynamic Programming through problem solving, mathematical reasoning, and optimized C++ solutions.
+# Dynamic_Programming
+
+**- TOP-DOWN me BIG problem ko break krte krte base case tak jaate hain, whereas BOTTOM-UP me base case se hi start krke BIG problem tak build krte hain.**
+
+- Recursion + Memoization = Top-Down
+- Tabulation = Bottom-Up 
