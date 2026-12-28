@@ -7,3 +7,7 @@
 
 
 **- In DP Memo - Initialize DP with a sentinel value that is guaranteed to be outside the valid range of answers.** 
+
+
+
+ - In **DP on Rectangles** - directly writing Tabulation is much more intuitive.
